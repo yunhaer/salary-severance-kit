@@ -2,8 +2,8 @@
 
 4대보험과 간이세액을 반영한 월 실수령액, 법정 퇴직금과 퇴직소득세, 2026년 실업급여까지 한 번에.
 
-- 라이브: https://yunhaer.github.io/salary-severance-kit/
-- 개인정보처리방침: https://yunhaer.github.io/salary-severance-kit/privacy.html
+- 라이브: https://yunhaer.com/salary-severance-kit/
+- 개인정보처리방침: https://yunhaer.com/salary-severance-kit/privacy.html
 
 ## 기능
 - 2026년 4대보험 요율(국민연금 9.5%, 건강보험 7.19%, 장기요양 0.9448%, 고용보험 1.8%) 근로자 부담
@@ -21,5 +21,5 @@
 ## 면책
 참고용 계산기이며 세무·노무 자문이 아닙니다. 실제 원천징수와 퇴직금은 회사 규정·연말정산에 따릅니다.
 
-문의: iamkimuk@gmail.com
+문의: contact@yunhaer.com
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yunhaer.github.io/salary-severance-kit/sitemap.xml
+Sitemap: https://yunhaer.com/salary-severance-kit/sitemap.xml
