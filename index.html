@@ -1117,8 +1117,13 @@
 
   /* ================= 화면 ================= */
   var $ = function (id) { return document.getElementById(id); };
-  function comma(n) { return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
-  function won(n) { return comma(n || 0) + "원"; }
+  function comma(n) {
+    var v = Math.round((n || 0) * 100) / 100;
+    var p = String(v).split(".");
+    p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return p.join(".");
+  }
+  function won(n) { return comma(Math.round(n || 0)) + "원"; }
   function wonShort(n) {
     n = Math.round(n || 0);
     var a = Math.abs(n);
